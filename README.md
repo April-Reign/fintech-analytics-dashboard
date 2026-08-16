@@ -99,3 +99,4 @@ Create and activate a virtual environment, then install the required packages:
 
 ```bash
 pip install -r requirements.txt
+python -m streamlit run app.py
