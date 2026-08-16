@@ -1,0 +1,501 @@
+customer_id,signup_date,country,plan,age_band
+C0001,2025-10-16,United Kingdom,Standard,25-34
+C0002,2024-08-16,Spain,Plus,35-44
+C0003,2025-07-12,United Kingdom,Plus,18-24
+C0004,2024-04-05,Spain,Standard,35-44
+C0005,2025-07-28,Spain,Plus,35-44
+C0006,2025-03-05,Spain,Standard,25-34
+C0007,2024-01-07,Ireland,Premium,35-44
+C0008,2024-12-14,Portugal,Standard,55+
+C0009,2024-12-10,United Kingdom,Standard,18-24
+C0010,2024-12-18,Germany,Standard,18-24
+C0011,2025-04-15,Germany,Standard,55+
+C0012,2024-03-21,Germany,Standard,35-44
+C0013,2025-01-05,Germany,Standard,18-24
+C0014,2025-11-08,Spain,Premium,55+
+C0015,2024-08-26,Ireland,Standard,25-34
+C0016,2025-10-12,Ireland,Standard,25-34
+C0017,2024-08-02,France,Standard,55+
+C0018,2025-10-25,United Kingdom,Plus,25-34
+C0019,2024-09-07,Spain,Standard,25-34
+C0020,2025-10-17,France,Plus,35-44
+C0021,2024-02-27,Spain,Premium,45-54
+C0022,2025-02-14,Portugal,Standard,55+
+C0023,2025-08-03,France,Standard,35-44
+C0024,2025-02-09,France,Standard,25-34
+C0025,2024-09-09,France,Plus,25-34
+C0026,2025-08-21,Poland,Premium,25-34
+C0027,2024-08-12,Spain,Standard,18-24
+C0028,2024-02-18,Ireland,Standard,35-44
+C0029,2025-11-27,Poland,Plus,25-34
+C0030,2025-09-02,Poland,Standard,55+
+C0031,2024-01-12,France,Plus,35-44
+C0032,2025-07-03,Ireland,Standard,35-44
+C0033,2024-04-24,Portugal,Standard,25-34
+C0034,2024-09-26,Germany,Premium,35-44
+C0035,2024-04-18,Ireland,Plus,45-54
+C0036,2025-06-03,Germany,Standard,25-34
+C0037,2024-06-14,Germany,Metal,55+
+C0038,2024-01-01,Germany,Standard,18-24
+C0039,2025-01-06,Ireland,Premium,25-34
+C0040,2024-09-03,Germany,Metal,18-24
+C0041,2025-05-12,Ireland,Standard,45-54
+C0042,2024-05-08,Spain,Plus,55+
+C0043,2024-06-18,Portugal,Standard,35-44
+C0044,2024-08-04,Germany,Premium,35-44
+C0045,2024-11-15,Poland,Metal,35-44
+C0046,2025-03-24,Germany,Standard,25-34
+C0047,2024-03-06,Portugal,Standard,35-44
+C0048,2025-08-25,Spain,Standard,35-44
+C0049,2024-03-01,Spain,Standard,18-24
+C0050,2024-12-04,United Kingdom,Standard,25-34
+C0051,2025-05-12,Spain,Standard,35-44
+C0052,2025-08-07,Germany,Standard,45-54
+C0053,2025-02-20,Spain,Standard,35-44
+C0054,2024-12-28,Poland,Standard,45-54
+C0055,2024-02-25,France,Plus,35-44
+C0056,2024-03-03,Poland,Plus,45-54
+C0057,2024-04-21,Spain,Standard,35-44
+C0058,2024-05-23,Poland,Standard,25-34
+C0059,2024-03-18,Poland,Premium,45-54
+C0060,2024-04-10,United Kingdom,Plus,35-44
+C0061,2024-01-16,United Kingdom,Premium,45-54
+C0062,2024-06-19,Poland,Standard,25-34
+C0063,2025-02-14,United Kingdom,Standard,18-24
+C0064,2025-02-03,Portugal,Premium,45-54
+C0065,2024-10-19,Poland,Plus,35-44
+C0066,2025-07-23,France,Plus,25-34
+C0067,2024-10-30,Spain,Metal,35-44
+C0068,2025-07-09,United Kingdom,Plus,18-24
+C0069,2025-08-21,Poland,Standard,45-54
+C0070,2024-06-10,United Kingdom,Metal,18-24
+C0071,2024-07-09,United Kingdom,Plus,35-44
+C0072,2024-08-28,Poland,Standard,45-54
+C0073,2024-09-09,Germany,Plus,35-44
+C0074,2025-03-05,France,Plus,35-44
+C0075,2024-09-24,Spain,Plus,25-34
+C0076,2024-09-28,Poland,Standard,35-44
+C0077,2025-04-13,Portugal,Premium,55+
+C0078,2024-01-10,Poland,Plus,35-44
+C0079,2024-04-12,United Kingdom,Standard,35-44
+C0080,2024-05-15,Portugal,Premium,45-54
+C0081,2025-01-13,Portugal,Standard,45-54
+C0082,2024-11-05,Germany,Metal,45-54
+C0083,2025-06-25,United Kingdom,Plus,35-44
+C0084,2025-11-10,United Kingdom,Metal,18-24
+C0085,2024-04-28,United Kingdom,Plus,25-34
+C0086,2024-10-15,Germany,Standard,25-34
+C0087,2025-10-11,Ireland,Standard,25-34
+C0088,2024-02-22,United Kingdom,Plus,45-54
+C0089,2024-02-15,United Kingdom,Standard,18-24
+C0090,2024-09-25,Spain,Plus,35-44
+C0091,2025-03-13,Germany,Standard,18-24
+C0092,2024-06-01,Germany,Standard,25-34
+C0093,2025-07-19,Spain,Standard,18-24
+C0094,2025-01-08,Ireland,Metal,18-24
+C0095,2025-01-01,Spain,Plus,35-44
+C0096,2024-12-28,Ireland,Plus,45-54
+C0097,2025-09-27,France,Standard,55+
+C0098,2024-06-15,Ireland,Premium,45-54
+C0099,2024-01-26,Spain,Plus,25-34
+C0100,2025-02-25,Ireland,Plus,35-44
+C0101,2024-09-11,Portugal,Standard,35-44
+C0102,2025-01-26,Ireland,Standard,25-34
+C0103,2024-07-23,Ireland,Premium,25-34
+C0104,2024-08-21,Spain,Standard,25-34
+C0105,2024-12-02,Portugal,Premium,55+
+C0106,2024-10-12,Portugal,Plus,25-34
+C0107,2025-07-03,Portugal,Metal,18-24
+C0108,2024-09-24,Spain,Plus,55+
+C0109,2024-02-09,United Kingdom,Plus,25-34
+C0110,2024-11-17,Poland,Plus,35-44
+C0111,2025-01-29,Germany,Standard,18-24
+C0112,2025-03-22,United Kingdom,Standard,45-54
+C0113,2025-11-17,Spain,Standard,18-24
+C0114,2025-11-11,Portugal,Plus,35-44
+C0115,2024-05-07,France,Premium,35-44
+C0116,2025-11-13,Poland,Standard,35-44
+C0117,2025-07-21,Spain,Standard,35-44
+C0118,2025-01-23,France,Plus,25-34
+C0119,2025-08-05,Portugal,Standard,45-54
+C0120,2024-11-07,Portugal,Standard,45-54
+C0121,2025-09-13,France,Standard,25-34
+C0122,2025-11-22,Spain,Standard,45-54
+C0123,2024-06-22,France,Standard,35-44
+C0124,2025-10-10,Germany,Standard,45-54
+C0125,2024-08-28,France,Standard,45-54
+C0126,2024-05-30,United Kingdom,Standard,55+
+C0127,2025-09-17,Ireland,Premium,25-34
+C0128,2025-10-06,Germany,Standard,35-44
+C0129,2025-05-21,Poland,Standard,35-44
+C0130,2024-01-06,Ireland,Premium,45-54
+C0131,2025-03-11,Spain,Standard,55+
+C0132,2025-06-14,Poland,Standard,25-34
+C0133,2024-05-04,Poland,Standard,25-34
+C0134,2025-06-27,Germany,Plus,55+
+C0135,2025-03-29,Germany,Premium,45-54
+C0136,2025-03-12,Ireland,Premium,25-34
+C0137,2024-06-11,France,Premium,25-34
+C0138,2024-09-10,Ireland,Plus,45-54
+C0139,2025-06-17,Poland,Plus,25-34
+C0140,2024-03-20,France,Standard,25-34
+C0141,2024-11-23,Germany,Standard,25-34
+C0142,2025-01-27,France,Standard,25-34
+C0143,2025-02-28,Poland,Standard,25-34
+C0144,2024-03-04,Spain,Premium,25-34
+C0145,2025-08-21,France,Standard,45-54
+C0146,2025-08-12,Poland,Standard,55+
+C0147,2024-11-01,Ireland,Standard,45-54
+C0148,2025-03-05,Germany,Plus,35-44
+C0149,2025-09-09,Spain,Standard,25-34
+C0150,2025-05-12,United Kingdom,Standard,35-44
+C0151,2025-02-18,France,Standard,25-34
+C0152,2024-05-10,Germany,Standard,55+
+C0153,2025-08-29,Germany,Plus,18-24
+C0154,2025-03-14,Spain,Premium,25-34
+C0155,2024-09-23,Poland,Standard,25-34
+C0156,2024-12-11,Ireland,Premium,25-34
+C0157,2025-03-07,Portugal,Premium,25-34
+C0158,2025-07-06,United Kingdom,Metal,25-34
+C0159,2025-10-27,United Kingdom,Premium,35-44
+C0160,2024-02-01,Spain,Standard,18-24
+C0161,2024-06-05,Spain,Standard,35-44
+C0162,2025-07-31,Spain,Standard,25-34
+C0163,2025-01-12,Spain,Plus,55+
+C0164,2024-04-27,Ireland,Premium,55+
+C0165,2024-04-20,Germany,Standard,25-34
+C0166,2025-11-24,Poland,Standard,35-44
+C0167,2024-03-18,Germany,Plus,35-44
+C0168,2024-04-14,France,Premium,45-54
+C0169,2025-09-06,Ireland,Standard,55+
+C0170,2024-02-12,Portugal,Standard,35-44
+C0171,2024-03-11,Germany,Plus,18-24
+C0172,2025-03-06,Ireland,Standard,25-34
+C0173,2025-01-05,France,Premium,25-34
+C0174,2024-06-05,Poland,Standard,35-44
+C0175,2025-10-28,Portugal,Plus,55+
+C0176,2025-05-10,Poland,Standard,35-44
+C0177,2024-10-01,Portugal,Premium,45-54
+C0178,2024-03-29,Portugal,Premium,25-34
+C0179,2025-04-20,Germany,Plus,25-34
+C0180,2024-01-30,Poland,Premium,25-34
+C0181,2024-08-05,Portugal,Premium,25-34
+C0182,2025-09-02,France,Premium,35-44
+C0183,2025-06-13,Spain,Standard,35-44
+C0184,2025-05-15,Germany,Premium,35-44
+C0185,2025-10-23,France,Standard,45-54
+C0186,2024-04-05,Portugal,Standard,35-44
+C0187,2024-11-09,France,Plus,25-34
+C0188,2025-06-27,Portugal,Standard,35-44
+C0189,2024-12-04,Portugal,Plus,25-34
+C0190,2024-09-14,Spain,Standard,25-34
+C0191,2024-05-02,France,Standard,45-54
+C0192,2024-07-08,Spain,Standard,25-34
+C0193,2025-08-26,Ireland,Standard,25-34
+C0194,2024-04-12,Ireland,Standard,25-34
+C0195,2024-07-02,Portugal,Standard,35-44
+C0196,2024-10-07,United Kingdom,Metal,35-44
+C0197,2024-05-09,France,Premium,25-34
+C0198,2024-01-13,Germany,Standard,25-34
+C0199,2024-12-14,Spain,Metal,25-34
+C0200,2025-05-04,United Kingdom,Premium,25-34
+C0201,2024-03-16,Germany,Plus,18-24
+C0202,2024-06-01,Ireland,Plus,25-34
+C0203,2024-09-11,United Kingdom,Plus,25-34
+C0204,2025-09-02,Ireland,Plus,45-54
+C0205,2025-01-24,Poland,Premium,25-34
+C0206,2025-08-25,Poland,Standard,35-44
+C0207,2025-09-16,France,Standard,45-54
+C0208,2025-10-02,Spain,Standard,18-24
+C0209,2024-09-02,Spain,Plus,25-34
+C0210,2025-02-22,Poland,Plus,25-34
+C0211,2024-02-03,Spain,Standard,25-34
+C0212,2025-04-09,United Kingdom,Plus,55+
+C0213,2025-10-02,Germany,Plus,55+
+C0214,2025-03-11,United Kingdom,Standard,35-44
+C0215,2024-09-29,Ireland,Standard,18-24
+C0216,2024-11-10,Germany,Plus,35-44
+C0217,2024-10-22,Poland,Standard,35-44
+C0218,2025-02-16,Portugal,Standard,25-34
+C0219,2024-03-23,Germany,Standard,25-34
+C0220,2024-11-26,Germany,Standard,18-24
+C0221,2025-11-21,Ireland,Premium,35-44
+C0222,2024-01-22,Ireland,Plus,25-34
+C0223,2024-02-11,Ireland,Premium,25-34
+C0224,2025-10-29,Poland,Premium,25-34
+C0225,2025-08-22,Poland,Plus,25-34
+C0226,2024-04-03,Poland,Standard,25-34
+C0227,2025-11-17,United Kingdom,Premium,25-34
+C0228,2025-05-22,Portugal,Plus,25-34
+C0229,2025-07-17,United Kingdom,Standard,25-34
+C0230,2024-11-27,United Kingdom,Metal,25-34
+C0231,2025-06-10,Ireland,Metal,35-44
+C0232,2025-07-09,Poland,Standard,25-34
+C0233,2025-01-05,Germany,Premium,35-44
+C0234,2024-02-22,Spain,Standard,18-24
+C0235,2024-10-21,Poland,Premium,25-34
+C0236,2024-01-30,France,Plus,25-34
+C0237,2024-06-11,Portugal,Plus,35-44
+C0238,2024-04-05,Spain,Metal,55+
+C0239,2025-04-17,United Kingdom,Plus,25-34
+C0240,2024-10-25,Germany,Plus,25-34
+C0241,2025-05-09,Poland,Standard,35-44
+C0242,2025-01-27,Spain,Premium,35-44
+C0243,2024-05-19,Ireland,Standard,45-54
+C0244,2025-02-28,Portugal,Metal,35-44
+C0245,2024-01-03,Portugal,Plus,45-54
+C0246,2025-08-16,France,Standard,18-24
+C0247,2025-07-05,Poland,Standard,35-44
+C0248,2025-07-10,Poland,Standard,25-34
+C0249,2024-07-12,France,Standard,25-34
+C0250,2025-02-24,United Kingdom,Standard,25-34
+C0251,2025-01-25,Poland,Metal,45-54
+C0252,2025-10-29,Spain,Standard,18-24
+C0253,2025-05-29,Germany,Standard,18-24
+C0254,2025-03-26,United Kingdom,Standard,25-34
+C0255,2024-05-27,Poland,Premium,55+
+C0256,2024-03-17,Poland,Premium,25-34
+C0257,2025-09-30,France,Standard,18-24
+C0258,2024-12-02,Ireland,Plus,35-44
+C0259,2024-11-20,France,Plus,45-54
+C0260,2025-07-08,United Kingdom,Plus,25-34
+C0261,2025-12-01,Portugal,Metal,35-44
+C0262,2025-03-20,United Kingdom,Premium,35-44
+C0263,2024-04-12,Poland,Standard,25-34
+C0264,2024-01-30,United Kingdom,Standard,18-24
+C0265,2025-01-02,Portugal,Standard,25-34
+C0266,2025-02-25,Germany,Plus,25-34
+C0267,2024-06-28,United Kingdom,Plus,25-34
+C0268,2025-11-30,Spain,Standard,35-44
+C0269,2024-08-25,Poland,Plus,25-34
+C0270,2025-11-13,United Kingdom,Premium,25-34
+C0271,2024-10-21,France,Standard,18-24
+C0272,2024-12-19,Germany,Standard,55+
+C0273,2024-09-13,Poland,Premium,25-34
+C0274,2025-01-28,Ireland,Standard,25-34
+C0275,2025-08-08,Portugal,Plus,55+
+C0276,2024-10-29,United Kingdom,Metal,35-44
+C0277,2024-10-08,United Kingdom,Plus,35-44
+C0278,2024-02-20,Germany,Plus,45-54
+C0279,2024-10-20,Ireland,Premium,35-44
+C0280,2024-12-26,Spain,Plus,35-44
+C0281,2025-11-25,Ireland,Plus,35-44
+C0282,2024-05-20,France,Standard,35-44
+C0283,2024-02-10,Portugal,Premium,18-24
+C0284,2025-01-08,France,Standard,55+
+C0285,2024-11-30,France,Standard,25-34
+C0286,2025-07-06,Portugal,Standard,55+
+C0287,2024-06-17,Portugal,Premium,55+
+C0288,2024-10-29,France,Premium,45-54
+C0289,2025-04-24,United Kingdom,Standard,55+
+C0290,2025-11-23,France,Plus,25-34
+C0291,2025-07-24,Portugal,Standard,25-34
+C0292,2024-09-27,Germany,Standard,25-34
+C0293,2025-11-19,Portugal,Plus,45-54
+C0294,2025-01-15,United Kingdom,Plus,25-34
+C0295,2025-09-26,Germany,Standard,35-44
+C0296,2025-10-25,United Kingdom,Plus,25-34
+C0297,2024-11-05,France,Standard,18-24
+C0298,2024-02-08,Portugal,Metal,18-24
+C0299,2024-08-28,Germany,Standard,25-34
+C0300,2025-11-17,France,Plus,35-44
+C0301,2025-08-24,France,Plus,45-54
+C0302,2025-11-01,United Kingdom,Premium,35-44
+C0303,2024-10-13,United Kingdom,Plus,25-34
+C0304,2025-03-31,Spain,Premium,18-24
+C0305,2025-01-11,Germany,Premium,35-44
+C0306,2024-03-03,Poland,Standard,55+
+C0307,2025-04-10,United Kingdom,Plus,35-44
+C0308,2025-09-03,United Kingdom,Standard,25-34
+C0309,2024-05-08,Ireland,Plus,18-24
+C0310,2025-07-21,Spain,Plus,45-54
+C0311,2024-08-26,Portugal,Premium,45-54
+C0312,2025-09-02,United Kingdom,Standard,55+
+C0313,2024-05-13,Germany,Standard,25-34
+C0314,2025-11-07,Ireland,Standard,18-24
+C0315,2024-08-31,Germany,Standard,25-34
+C0316,2024-02-23,Spain,Plus,35-44
+C0317,2024-03-06,Poland,Standard,25-34
+C0318,2025-08-30,United Kingdom,Standard,25-34
+C0319,2025-09-21,United Kingdom,Plus,55+
+C0320,2025-11-05,Germany,Standard,35-44
+C0321,2024-02-01,United Kingdom,Metal,45-54
+C0322,2025-03-12,France,Standard,35-44
+C0323,2025-03-30,United Kingdom,Premium,25-34
+C0324,2024-05-31,United Kingdom,Standard,35-44
+C0325,2025-08-22,Germany,Plus,25-34
+C0326,2025-09-03,Germany,Standard,35-44
+C0327,2025-03-16,United Kingdom,Premium,18-24
+C0328,2025-11-01,France,Premium,35-44
+C0329,2024-08-08,Poland,Standard,25-34
+C0330,2024-12-13,Ireland,Standard,25-34
+C0331,2024-04-07,Portugal,Standard,35-44
+C0332,2025-01-18,Spain,Plus,25-34
+C0333,2024-04-03,Ireland,Standard,25-34
+C0334,2025-01-16,Ireland,Standard,18-24
+C0335,2025-07-29,Germany,Standard,18-24
+C0336,2024-12-28,Ireland,Plus,45-54
+C0337,2024-02-22,Portugal,Plus,25-34
+C0338,2025-08-14,Germany,Standard,35-44
+C0339,2024-08-17,Ireland,Standard,45-54
+C0340,2025-01-11,United Kingdom,Premium,35-44
+C0341,2025-03-15,Ireland,Plus,45-54
+C0342,2025-09-28,Germany,Plus,35-44
+C0343,2025-09-15,France,Premium,25-34
+C0344,2024-07-03,Portugal,Plus,25-34
+C0345,2024-12-13,Portugal,Standard,45-54
+C0346,2025-08-02,France,Standard,18-24
+C0347,2025-10-10,United Kingdom,Standard,35-44
+C0348,2025-01-20,Poland,Standard,25-34
+C0349,2024-11-15,France,Standard,55+
+C0350,2025-09-02,United Kingdom,Premium,25-34
+C0351,2025-09-24,United Kingdom,Plus,25-34
+C0352,2025-11-08,Poland,Standard,25-34
+C0353,2024-10-06,Spain,Premium,18-24
+C0354,2025-03-16,United Kingdom,Standard,35-44
+C0355,2025-05-13,Germany,Plus,18-24
+C0356,2025-02-08,Germany,Standard,25-34
+C0357,2024-08-04,Ireland,Standard,25-34
+C0358,2024-12-01,United Kingdom,Standard,35-44
+C0359,2024-06-28,Spain,Standard,35-44
+C0360,2025-05-27,Germany,Premium,45-54
+C0361,2024-03-14,Poland,Premium,18-24
+C0362,2024-01-20,Poland,Premium,45-54
+C0363,2025-08-12,Poland,Plus,35-44
+C0364,2025-03-03,Portugal,Standard,18-24
+C0365,2024-11-28,Spain,Premium,35-44
+C0366,2025-01-05,United Kingdom,Standard,18-24
+C0367,2025-03-22,Germany,Standard,18-24
+C0368,2024-11-13,France,Standard,25-34
+C0369,2024-06-21,United Kingdom,Standard,18-24
+C0370,2025-06-06,Spain,Premium,25-34
+C0371,2025-10-22,Ireland,Standard,18-24
+C0372,2024-09-19,Spain,Standard,25-34
+C0373,2025-11-02,United Kingdom,Standard,45-54
+C0374,2025-05-20,Poland,Premium,45-54
+C0375,2025-04-04,France,Premium,35-44
+C0376,2025-10-12,Germany,Standard,55+
+C0377,2024-11-19,Spain,Standard,25-34
+C0378,2025-10-08,Portugal,Premium,35-44
+C0379,2024-12-26,Germany,Standard,25-34
+C0380,2024-02-08,United Kingdom,Standard,25-34
+C0381,2025-10-22,Ireland,Metal,18-24
+C0382,2025-08-31,Germany,Standard,35-44
+C0383,2024-02-12,Poland,Premium,35-44
+C0384,2024-07-11,Portugal,Plus,35-44
+C0385,2024-03-04,Poland,Standard,45-54
+C0386,2024-12-17,France,Standard,35-44
+C0387,2024-02-10,Spain,Plus,55+
+C0388,2025-06-20,Germany,Plus,25-34
+C0389,2024-10-16,Poland,Standard,25-34
+C0390,2025-09-04,United Kingdom,Premium,35-44
+C0391,2024-03-08,Portugal,Standard,35-44
+C0392,2024-10-17,Portugal,Plus,35-44
+C0393,2025-09-09,Ireland,Standard,18-24
+C0394,2025-11-10,Spain,Premium,25-34
+C0395,2025-11-02,France,Plus,18-24
+C0396,2024-03-27,Portugal,Plus,35-44
+C0397,2024-12-02,Ireland,Standard,35-44
+C0398,2025-06-23,United Kingdom,Plus,25-34
+C0399,2025-01-05,United Kingdom,Standard,25-34
+C0400,2024-08-07,Portugal,Metal,25-34
+C0401,2024-08-19,Spain,Standard,25-34
+C0402,2024-04-13,Germany,Premium,45-54
+C0403,2025-06-23,United Kingdom,Plus,45-54
+C0404,2025-09-24,Spain,Plus,25-34
+C0405,2024-07-04,Ireland,Plus,35-44
+C0406,2024-06-18,France,Standard,25-34
+C0407,2025-11-23,France,Standard,25-34
+C0408,2024-10-18,Ireland,Plus,25-34
+C0409,2025-06-30,Spain,Standard,45-54
+C0410,2025-04-25,Ireland,Standard,35-44
+C0411,2025-08-07,Poland,Standard,25-34
+C0412,2025-01-26,Germany,Standard,55+
+C0413,2024-07-23,Ireland,Plus,45-54
+C0414,2024-02-23,France,Standard,25-34
+C0415,2024-04-15,France,Premium,45-54
+C0416,2024-10-18,United Kingdom,Premium,25-34
+C0417,2025-06-09,Spain,Premium,18-24
+C0418,2024-08-15,Ireland,Standard,25-34
+C0419,2024-01-28,Poland,Standard,35-44
+C0420,2024-08-29,Poland,Metal,25-34
+C0421,2024-01-29,Portugal,Metal,45-54
+C0422,2025-10-27,Portugal,Premium,18-24
+C0423,2024-10-20,Ireland,Standard,45-54
+C0424,2025-04-25,Poland,Plus,55+
+C0425,2024-01-20,Portugal,Standard,18-24
+C0426,2025-09-15,Germany,Standard,45-54
+C0427,2024-08-31,Portugal,Standard,25-34
+C0428,2025-10-16,Ireland,Plus,18-24
+C0429,2025-05-26,Germany,Standard,35-44
+C0430,2025-08-11,Spain,Plus,25-34
+C0431,2024-01-02,Germany,Standard,35-44
+C0432,2024-07-10,France,Plus,35-44
+C0433,2025-01-04,United Kingdom,Metal,35-44
+C0434,2025-06-03,Germany,Standard,45-54
+C0435,2024-02-14,France,Standard,25-34
+C0436,2024-01-17,Portugal,Premium,25-34
+C0437,2025-11-03,France,Standard,35-44
+C0438,2024-12-06,Spain,Standard,35-44
+C0439,2025-10-20,Spain,Premium,35-44
+C0440,2025-05-05,France,Standard,18-24
+C0441,2025-04-13,United Kingdom,Standard,18-24
+C0442,2024-07-23,United Kingdom,Standard,25-34
+C0443,2025-02-11,Ireland,Standard,25-34
+C0444,2025-10-24,Spain,Standard,45-54
+C0445,2024-02-18,Ireland,Plus,25-34
+C0446,2025-01-11,Poland,Premium,35-44
+C0447,2025-01-30,Portugal,Metal,25-34
+C0448,2025-05-24,Portugal,Premium,35-44
+C0449,2024-03-25,France,Standard,25-34
+C0450,2024-07-03,Germany,Standard,18-24
+C0451,2024-12-01,France,Standard,25-34
+C0452,2025-03-12,Spain,Plus,25-34
+C0453,2024-02-13,France,Premium,25-34
+C0454,2025-03-21,Portugal,Plus,45-54
+C0455,2024-02-28,United Kingdom,Plus,25-34
+C0456,2025-06-09,Ireland,Plus,25-34
+C0457,2024-02-01,Spain,Premium,35-44
+C0458,2025-03-24,United Kingdom,Standard,25-34
+C0459,2025-10-22,Portugal,Standard,55+
+C0460,2024-02-03,Germany,Standard,25-34
+C0461,2025-01-14,Portugal,Standard,18-24
+C0462,2024-05-20,Germany,Standard,25-34
+C0463,2024-10-12,Spain,Metal,18-24
+C0464,2024-07-09,Poland,Standard,55+
+C0465,2024-04-30,Portugal,Premium,35-44
+C0466,2024-08-07,Germany,Standard,55+
+C0467,2025-05-17,Spain,Standard,45-54
+C0468,2025-04-07,Spain,Premium,25-34
+C0469,2024-03-30,Ireland,Plus,45-54
+C0470,2024-11-23,France,Standard,18-24
+C0471,2025-07-09,Portugal,Premium,45-54
+C0472,2025-10-15,Spain,Premium,35-44
+C0473,2024-05-04,Spain,Premium,25-34
+C0474,2025-05-20,United Kingdom,Standard,35-44
+C0475,2025-04-23,Ireland,Metal,18-24
+C0476,2024-03-29,United Kingdom,Standard,55+
+C0477,2025-05-05,Germany,Standard,25-34
+C0478,2025-08-11,United Kingdom,Standard,25-34
+C0479,2024-03-16,Poland,Standard,35-44
+C0480,2024-05-11,Ireland,Premium,35-44
+C0481,2024-07-05,Ireland,Metal,25-34
+C0482,2024-02-26,Ireland,Standard,25-34
+C0483,2024-06-17,Spain,Standard,35-44
+C0484,2024-12-20,Germany,Premium,45-54
+C0485,2024-09-13,Spain,Plus,35-44
+C0486,2024-05-08,France,Standard,35-44
+C0487,2025-05-29,France,Standard,55+
+C0488,2024-06-06,Spain,Plus,35-44
+C0489,2025-09-11,Portugal,Premium,35-44
+C0490,2024-01-30,United Kingdom,Standard,35-44
+C0491,2025-08-13,Portugal,Plus,45-54
+C0492,2025-03-02,Germany,Plus,25-34
+C0493,2025-10-04,Germany,Standard,55+
+C0494,2025-05-09,Spain,Premium,35-44
+C0495,2024-10-31,Poland,Standard,18-24
+C0496,2025-03-26,Poland,Standard,25-34
+C0497,2025-09-13,Spain,Standard,35-44
+C0498,2024-12-19,Poland,Standard,25-34
+C0499,2025-07-29,United Kingdom,Standard,25-34
+C0500,2024-09-30,Poland,Standard,18-24
